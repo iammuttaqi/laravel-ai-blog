@@ -8,8 +8,7 @@ use Illuminate\Foundation\Queue\Queueable;
 use Prism\Prism\Enums\Provider;
 use Prism\Prism\Prism;
 
-class GenerateBlogPostsJob
-// class GenerateBlogPostsJob implements ShouldQueue
+class GenerateBlogPostsJob implements ShouldQueue
 {
     use Queueable;
 
