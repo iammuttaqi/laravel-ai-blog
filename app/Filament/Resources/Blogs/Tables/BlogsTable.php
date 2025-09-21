@@ -18,7 +18,7 @@ class BlogsTable
         return $table
             ->columns([
                 TextColumn::make('title')->searchable(),
-                ImageColumn::make('image'),
+                // ImageColumn::make('image'),
                 TextColumn::make('created_at')->dateTime()->sortable()->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('updated_at')->dateTime()->sortable()->toggleable(isToggledHiddenByDefault: true),
             ])
