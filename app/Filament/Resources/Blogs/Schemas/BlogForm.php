@@ -15,7 +15,7 @@ class BlogForm
             ->components([
                 TextInput::make('title')->required(),
                 RichEditor::make('content')->required()->columnSpanFull(),
-                FileUpload::make('image')->image(),
+                FileUpload::make('image')->image()->imageEditor()->imageCropAspectRatio('16:9')->columnSpanFull(),
             ]);
     }
 }
