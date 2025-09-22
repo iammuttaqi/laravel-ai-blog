@@ -53,6 +53,7 @@ class BlogForm
                                 Notification::make()->title('Content Updated')->body('You still need to save your changes.')->warning()->send();
                             } catch (\Exception $e) {
                                 Notification::make()->title('Update Failed')->body('There was an error updating the content. Please try again.')->danger()->send();
+                                dd($e);
                                 logger()->error('Blog content update failed', [$e]);
                             }
                         });
